@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Build/cache output
+dist/
+build/
+coverage/
+.vite/
+
+# Logs and runtime files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+
+# Local platform state
+.railway/
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
